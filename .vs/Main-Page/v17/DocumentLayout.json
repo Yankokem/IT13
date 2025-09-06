@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\adach\\source\\repos\\IT13 - Final Project\\Main-Page\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2940CD8F-ADAA-4430-B6F0-6F98C8100F42}|Main-Page\\Main-Page.csproj|c:\\users\\adach\\source\\repos\\it13 - final project\\main-page\\main-page\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2940CD8F-ADAA-4430-B6F0-6F98C8100F42}|Main-Page\\Main-Page.csproj|solutionrelative:main-page\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2940CD8F-ADAA-4430-B6F0-6F98C8100F42}|Main-Page\\Main-Page.csproj|c:\\users\\adach\\source\\repos\\it13 - final project\\main-page\\main-page\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2940CD8F-ADAA-4430-B6F0-6F98C8100F42}|Main-Page\\Main-Page.csproj|solutionrelative:main-page\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\adach\\source\\repos\\IT13 - Final Project\\Main-Page\\Main-Page\\Form1.cs",
+              "RelativeDocumentMoniker": "Main-Page\\Form1.cs",
+              "ToolTip": "C:\\Users\\adach\\source\\repos\\IT13 - Final Project\\Main-Page\\Main-Page\\Form1.cs [Design]",
+              "RelativeToolTip": "Main-Page\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T12:27:25.63Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\adach\\source\\repos\\IT13 - Final Project\\Main-Page\\Main-Page\\Form1.cs",
+              "RelativeDocumentMoniker": "Main-Page\\Form1.cs",
+              "ToolTip": "C:\\Users\\adach\\source\\repos\\IT13 - Final Project\\Main-Page\\Main-Page\\Form1.cs",
+              "RelativeToolTip": "Main-Page\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T06:21:11.153Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
