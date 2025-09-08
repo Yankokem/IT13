@@ -1,17 +1,21 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\adach\\source\\repos\\IT13 - Final Project\\Login-Page\\",
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\IT13\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DEED65E8-D360-414F-90EE-D0ABF625D9CE}|Login-Page\\Login-Page.csproj|c:\\users\\adach\\source\\repos\\it13 - final project\\login-page\\login-page\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{DEED65E8-D360-414F-90EE-D0ABF625D9CE}|Login-Page\\Login-Page.csproj|c:\\users\\admin\\source\\repos\\it13\\login-page\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{DEED65E8-D360-414F-90EE-D0ABF625D9CE}|Login-Page\\Login-Page.csproj|solutionrelative:login-page\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DEED65E8-D360-414F-90EE-D0ABF625D9CE}|Login-Page\\Login-Page.csproj|c:\\users\\adach\\source\\repos\\it13 - final project\\login-page\\login-page\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DEED65E8-D360-414F-90EE-D0ABF625D9CE}|Login-Page\\Login-Page.csproj|c:\\users\\admin\\source\\repos\\it13\\login-page\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DEED65E8-D360-414F-90EE-D0ABF625D9CE}|Login-Page\\Login-Page.csproj|solutionrelative:login-page\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DEED65E8-D360-414F-90EE-D0ABF625D9CE}|Login-Page\\Login-Page.csproj|c:\\users\\adach\\source\\repos\\it13 - final project\\login-page\\login-page\\roundedform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{DEED65E8-D360-414F-90EE-D0ABF625D9CE}|Login-Page\\Login-Page.csproj|c:\\users\\admin\\source\\repos\\it13\\login-page\\login-page.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DEED65E8-D360-414F-90EE-D0ABF625D9CE}|Login-Page\\Login-Page.csproj|solutionrelative:login-page\\login-page.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEED65E8-D360-414F-90EE-D0ABF625D9CE}|Login-Page\\Login-Page.csproj|c:\\users\\admin\\source\\repos\\it13\\login-page\\roundedform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DEED65E8-D360-414F-90EE-D0ABF625D9CE}|Login-Page\\Login-Page.csproj|solutionrelative:login-page\\roundedform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -28,11 +32,11 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\adach\\source\\repos\\IT13 - Final Project\\Login-Page\\Login-Page\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\IT13\\Login-Page\\Form1.cs",
               "RelativeDocumentMoniker": "Login-Page\\Form1.cs",
-              "ToolTip": "C:\\Users\\adach\\source\\repos\\IT13 - Final Project\\Login-Page\\Login-Page\\Form1.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\IT13\\Login-Page\\Form1.cs",
               "RelativeToolTip": "Login-Page\\Form1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA5AAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAawB4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-05T13:49:36.517Z",
               "IsPinned": true,
@@ -42,21 +46,34 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\adach\\source\\repos\\IT13 - Final Project\\Login-Page\\Login-Page\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\IT13\\Login-Page\\Form1.cs",
               "RelativeDocumentMoniker": "Login-Page\\Form1.cs",
-              "ToolTip": "C:\\Users\\adach\\source\\repos\\IT13 - Final Project\\Login-Page\\Login-Page\\Form1.cs [Design]",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\IT13\\Login-Page\\Form1.cs [Design]",
               "RelativeToolTip": "Login-Page\\Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-05T13:55:49.62Z",
+              "WhenOpened": "2025-09-08T02:21:48.221Z",
               "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "Login-Page",
+              "DocumentMoniker": "C:\\Users\\Admin\\Source\\Repos\\IT13\\Login-Page\\Login-Page.csproj",
+              "RelativeDocumentMoniker": "Login-Page\\Login-Page.csproj",
+              "ToolTip": "C:\\Users\\Admin\\Source\\Repos\\IT13\\Login-Page\\Login-Page.csproj",
+              "RelativeToolTip": "Login-Page\\Login-Page.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-08T02:21:44.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "RoundedForm.cs",
-              "DocumentMoniker": "C:\\Users\\adach\\source\\repos\\IT13 - Final Project\\Login-Page\\Login-Page\\RoundedForm.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\IT13\\Login-Page\\RoundedForm.cs",
               "RelativeDocumentMoniker": "Login-Page\\RoundedForm.cs",
-              "ToolTip": "C:\\Users\\adach\\source\\repos\\IT13 - Final Project\\Login-Page\\Login-Page\\RoundedForm.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\IT13\\Login-Page\\RoundedForm.cs",
               "RelativeToolTip": "Login-Page\\RoundedForm.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

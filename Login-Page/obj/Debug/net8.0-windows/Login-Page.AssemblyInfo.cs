@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Login-Page")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0d708bdfcf8e02aee77c174e71e2559bcde27ff8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4cdea3316621ae42af53172a8cd722b869e2114a")]
 [assembly: System.Reflection.AssemblyProductAttribute("Login-Page")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Login-Page")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
